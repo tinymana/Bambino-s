@@ -1,0 +1,5 @@
+import '@fontsource/lobster/latin-400.css'; import '@fontsource/bree-serif/latin-400.css'; import '@fontsource/figtree/latin-400.css'; import '@fontsource/figtree/latin-600.css';
+import { SHIRTS } from '../data/shirts'; import { SAM } from '../data/dialogue'; import { shirtCanvas } from '../view/textures-2d';
+document.getElementById('shirts')!.innerHTML = Object.values(SHIRTS).map(s => `<figure><i style="background-image:url(${shirtCanvas(s, 220).toDataURL('image/webp', .85)})"></i><figcaption><b>${s.name}</b>${s.hint}</figcaption></figure>`).join('');
+const L = ['pie', 'burned', 'uneven', 'wait', 'idle', 'perfect', 'waste', 'outOfStock', 'shirt', 'chatter', 'labor'].flatMap(k => SAM[k].lines); const q = document.getElementById('quote')!; let last = '';
+document.getElementById('more')!.addEventListener('click', () => { let t = last; while (t === last || t === q.textContent) t = L[Math.floor(Math.random() * L.length)]; last = t; q.textContent = t; q.classList.remove('pop'); void q.offsetWidth; q.classList.add('pop'); });

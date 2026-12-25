@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bambino's: A Little Italy Pizza Sim</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="A free 3D pizza restaurant game for your phone or computer. You manage the restaurant. Sam manages your stress.">
+<meta name="theme-color" content="#101a36">
+<meta property="og:title" content="Bambino's: A Little Italy Pizza Sim">
+<meta property="og:description" content="You manage the restaurant. Sam manages your stress.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://tinymana.github.io/Bambino-s/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M4 22a28 28 0 0 0 56 0z' fill='%234fa564'/%3E%3Cpath d='M8 22a24 24 0 0 0 48 0z' fill='%23eaf3c8'/%3E%3Cpath d='M11 22a21 21 0 0 0 42 0z' fill='%23f2747f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/src/site/site.css">
+</head>
+<body>
+<header class="hero">
+  <picture><source media="(max-aspect-ratio:1/1)" srcset="/src/assets/title-tall.webp"><img class="hero-art" src="/src/assets/title.webp" alt="Sam, the general manager, smiling in a watermelon shirt with a slice of pepperoni pizza"></picture>
+  <div class="hero-in">
+    <img class="logo" src="/src/assets/logo.webp" alt="Bambino's, A Little Italy Pizza Sim">
+    <p class="tag">You manage the restaurant. Sam manages your stress.</p>
+    <a class="btn xl" href="./play/">Clock in</a>
+    <p class="small">Free. Plays in your browser, on your phone or your computer.</p>
+  </div>
+</header>
+
+<main>
+<section class="cream meet">
+  <div class="wrap two">
+    <div>
+      <h1>This is Sam. He has notes.</h1>
+      <p>You just got promoted to manager at a busy pizza place in Little Italy, San Diego. Sam is your boss. He wants perfect pies, clean floors, happy guests and a payroll that makes him smile.</p>
+      <p>He walks the restaurant while you work. He picks up slices, checks the bathrooms and reads the reviews out loud. When his patience hits zero, you go to his office.</p>
+      <blockquote id="quote" aria-live="polite">That pepperoni distribution is personal.</blockquote>
+      <button class="btn cream" id="more">Ask him something else</button>
+    </div>
+    <img class="tilt" src="/src/assets/inspect.webp" alt="Sam holding up a slice to inspect the bottom while a nervous cook watches" loading="lazy" width="1400" height="788">
+  </div>
+</section>
+
+<section class="navy">
+  <div class="wrap">
+    <h2>Read the shirt before you read the schedule</h2>
+    <p class="lead">Sam wears a different one every day. It tells you what he is about to care about.</p>
+    <div class="shirts" id="shirts"></div>
+  </div>
+</section>
+
+<section class="check"><div class="wrap two rev">
+    <div class="phones"><img src="/src/site/play.webp" alt="The restaurant during dinner rush, with tickets across the top and jobs along the bottom" loading="lazy"><img src="/src/site/make.webp" alt="Making a pizza by hand, placing toppings on the cheese" loading="lazy"></div>
+    <div class="card">
+      <h2>Make the pie yourself</h2>
+      <p>Stretch the dough, spread the sauce, throw the cheese, place every topping, pull it at the right second and slice it straight. Every pizza gets a score out of 100. Sam has liked four in his life.</p>
+      <p>The restaurant keeps going while your hands are full of dough.</p>
+    </div>
+</div></section>
+
+<section class="pink"><div class="wrap two">
+    <div>
+      <h2>Then it is 6 PM</h2>
+      <p>The printer will not stop. The phone is ringing. A tour bus just opened its doors, the dishwasher is flooding and Sam texts that he will be back in 90 seconds.</p>
+      <ul class="facts"><li><b>18</b> crew with opinions about each other</li><li><b>14</b> kinds of guest, including Sam's relatives</li><li><b>111</b> things that can go wrong</li><li><b>9</b> challenge shifts, including the wedding</li></ul>
+    </div>
+    <img class="tilt r" src="/src/assets/rush.webp" alt="A server rushing a pepperoni pizza out of a packed kitchen" loading="lazy" width="815" height="941">
+</div></section>
+
+<section class="cream"><div class="wrap">
+    <h2>One more day</h2>
+    <p class="lead">Start on probation. Hire people, buy ovens, survive weekends, pass inspections, earn his trust and open more Bambino's. Your restaurant saves on your device after every shift.</p>
+    <div class="modes"><div><b>Career</b><span>From probation to pizza empire.</span></div><div><b>Endless</b><span>The doors never close.</span></div><div><b>Challenge shifts</b><span>Nine bad days, picked by Sam.</span></div><div><b>Daily challenge</b><span>One shift a day, same chaos for everybody.</span></div><div><b>Nightmare</b><span>Chili pepper shirt. Every day.</span></div><div><b>Relaxed</b><span>Longer fuses, same pizza.</span></div></div>
+</div></section>
+
+<section class="last"><img src="/src/assets/dough.webp" alt="A cook tossing dough in front of the brick oven" loading="lazy"><div class="wrap"><h2>Sam is looking at the clock.</h2><a class="btn xl" href="./play/">Clock in</a></div></section>
+</main>
+<footer><p>A Tiny Mana Studios game.</p><p>No ads, no accounts, nothing to buy.</p></footer>
+<script type="module" src="/src/site/site.ts"></script>
+</body>
+</html>

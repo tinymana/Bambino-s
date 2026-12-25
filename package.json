@@ -1,0 +1,28 @@
+{
+  "name": "bambinos",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:single": "tsc --noEmit && vite build --mode single",
+    "preview": "vite preview",
+    "test:sim": "tsx tests/sim.test.ts",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@fontsource/bree-serif": "^6.0.0",
+    "@fontsource/figtree": "^6.0.0",
+    "@fontsource/lobster": "^6.0.0",
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.180.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
